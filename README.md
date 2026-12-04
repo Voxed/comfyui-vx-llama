@@ -1,4 +1,4 @@
-# ComfyUI-VX-LLama
+# comfyui-vx-llama
 
 > [!WARNING]
 > **Work in progress.** This is an early code drop: the code is rough, documentation is incomplete, and nodes, inputs and behaviour may change without notice. Expect breaking changes.
